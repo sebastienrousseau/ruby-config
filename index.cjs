@@ -10,7 +10,7 @@ const content = fs.readFileSync(path.join(__dirname, defaultPreset), "utf8");
 
 module.exports = {
   name: "@sebastienrousseau/ruby-config",
-  version: "0.0.9",
+  version: "0.0.10",
   presets,
   defaultPreset,
   content,
